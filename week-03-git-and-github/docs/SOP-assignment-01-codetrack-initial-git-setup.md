@@ -24,7 +24,7 @@ At the end of this procedure:
 - The hidden `.git` directory is present.
 - Local and global Git names and email addresses are configured.
 - The effective identity for the CodeTrack repository has been verified.
-- Required technical screenshots and WhatsApp Status evidence have been collected.
+- Required technical screenshots have been collected.
 
 **Assignment scope:** This procedure creates a local repository only. A GitHub remote, authentication, and push are not required.
 
@@ -34,7 +34,7 @@ At the end of this procedure:
 2. Create the CodeTrack directory and initialize the repository.
 3. Configure and verify the local Git identity.
 4. Configure and verify the global Git identity.
-5. Share progress and capture the required evidence.
+5. Capture the required technical screenshots.
 
 ---
 
@@ -126,7 +126,7 @@ ls -a
 
 ### 3.1 Understanding the `.git` Directory
 
-> **Notes**The `.git`  folder stores the information Git needs to track changes in your project. Don’t delete it, or Git may lose track of the project.
+The `.git` directory stores the repository metadata Git uses to track changes and manage the repository's history. Do not delete it unless you intentionally want to remove the repository's Git metadata.
 
 ---
 
