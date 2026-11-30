@@ -47,15 +47,12 @@ At the end of this procedure:
 | Ubuntu Terminal | Run Git and file-system commands |
 | Git | Initialize and configure the local repository |
 | File system | Store the CodeTrack project |
-| WhatsApp | Share assignment progress as a Status |
-| DMI leaderboard | Provide the learner's progress link |
 
 ### 2.2 Prerequisites
 
 Before starting:
 
 - Have the full name and email address to use for Git commits.
-- Have access to your own DMI leaderboard progress link.
 - Ensure screenshots do not expose passwords, access tokens, private keys, or other sensitive information.
 
 Check whether Git is installed:
